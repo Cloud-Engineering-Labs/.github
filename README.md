@@ -16,7 +16,7 @@ Project-based cloud engineering for modern infrastructure professionals.
 
 ---
 
-## 🚀 Welcome
+## Welcome
 
 Cloud Engineering Lab is a project-based learning platform focused on helping engineers build real-world cloud infrastructure using Terraform.
 
@@ -24,7 +24,7 @@ Rather than isolated tutorials, every project is designed to simulate how infras
 
 ---
 
-# 🎯 Learning Paths
+# Learning Paths
 
 | Learning Path | Status |
 |---------------|--------|
@@ -37,7 +37,7 @@ Rather than isolated tutorials, every project is designed to simulate how infras
 
 ---
 
-# 📦 Every Project Includes
+# Every Project Includes
 
 - ✅ Production-ready Terraform
 - ✅ Architecture diagrams
@@ -48,7 +48,7 @@ Rather than isolated tutorials, every project is designed to simulate how infras
 
 ---
 
-# 📚 Featured Projects
+# Featured Projects
 
 | Project | Status |
 |----------|--------|
@@ -58,7 +58,7 @@ Rather than isolated tutorials, every project is designed to simulate how infras
 
 ---
 
-# 🌐 Connect
+# Connect
 
 - 🌍 https://cloudengineeringlab.com
 - 📺 https://youtube.com/@CloudEngineeringLab
