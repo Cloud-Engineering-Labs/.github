@@ -1,6 +1,6 @@
 <div align="center">
   
-<img width="1254" height="1254" alt="youtube icon" src="https://github.com/user-attachments/assets/3db8aa9e-adad-46b2-aaab-3e50fa01f9f0" />
+<img width="600" height="600" alt="youtube icon" src="https://github.com/user-attachments/assets/3db8aa9e-adad-46b2-aaab-3e50fa01f9f0" />
 
 # Cloud Engineering Lab
 
