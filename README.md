@@ -1,16 +1,14 @@
-<p align="center">
-  <img src="YOUR-CURRENT-LOGO-URL" width="150" alt="Cloud Engineering Lab Logo">
-</p>
+<div align="center">
 
-<h1 align="center">Cloud Engineering Lab</h1>
+<img width="300" height="300" alt="Cloud Engineering Lab Logo" src="https://github.com/user-attachments/assets/3db8aa9e-adad-46b2-aaab-3e50fa01f9f0" />
 
-<p align="center">
-  <strong>Build. Learn. Deploy.</strong>
-</p>
+# Cloud Engineering Lab
 
-<p align="center">
-  Real-world cloud engineering projects built with Infrastructure as Code.
-</p>
+### **Build. Learn. Deploy.**
+
+Real-world cloud engineering projects built with Infrastructure as Code.
+
+</div>
 
 ---
 
