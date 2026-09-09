@@ -50,13 +50,13 @@ Rather than isolated tutorials, every project is designed to simulate how infras
 
 ---
 
-# Featured Projects
+## Featured Projects
 
 | Project | Status |
-|----------|--------|
-| Project 001 – Azure Resource Group & Storage Account | 🚧 Coming Soon |
-| Project 002 – Networking | 📅 Planned |
-| Project 003 – Linux Virtual Machine | 📅 Planned |
+|---|---|
+| Project 001 — Deploy Your First Web Server | 🛠️ In Development |
+| Project 002 — Scale the Web Tier | 📅 Planned |
+| Project 003 — Configuration-Driven Servers | 📅 Planned |
 
 ---
 
